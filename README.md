@@ -21,6 +21,7 @@ It runs on Claude, an AI made by Anthropic, using your own API key. AI makes mis
 2. Go to [platform.claude.com](https://platform.claude.com). Add credit under **Billing**, and leave auto-reload off so you can never spend more than you put in. Then make a key under **API keys**.
 3. Paste the key into Prepside. It's locked on your computer and only ever sent to Anthropic.
 4. If you don't have Dropbox, press **Choose a folder** and pick where your files should go.
+5. In **Settings**, under **Cards**, put the name you want on your cites.
 
 Anthropic accounts are for people 18 and over. If you're younger, ask a parent or coach about making the key.
 
